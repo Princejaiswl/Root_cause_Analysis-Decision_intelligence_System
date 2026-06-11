@@ -53,6 +53,45 @@ The objective is to reduce Mean Time To Resolution (MTTR) and improve system rel
 
 ---
 
+
+## Roadmap
+
+### Phase 1 – Foundation ✅
+
+* [x] FastAPI Backend
+* [x] Kafka Event Streaming
+* [x] Producer & Consumer Services
+* [x] Machine Learning Prediction Engine
+* [x] Dockerized Deployment
+
+### Phase 2 – Decision Intelligence ✅
+
+* [x] Root Cause Analysis Engine
+* [x] Decision Recommendation Engine
+* [x] Event Simulation Framework
+
+### Phase 3 – Advanced Intelligence 🚧
+
+* [ ] Confidence Scoring
+* [ ] Incident Severity Classification
+* [ ] Impact Analysis
+* [ ] Recommendation Prioritization
+
+### Phase 4 – Enterprise Features 📋
+
+* [ ] Interactive Dashboard
+* [ ] Real-time Monitoring
+* [ ] Alert Correlation
+* [ ] Multi-Service Dependency Analysis
+
+### Phase 5 – AI Augmentation 🤖
+
+* [ ] LLM-Assisted RCA
+* [ ] Natural Language Incident Reports
+* [ ] AI-Powered Remediation Suggestions
+* [ ] Conversational Incident Analysis
+
+
 ## ▶️ How to Run
 
 ```bash

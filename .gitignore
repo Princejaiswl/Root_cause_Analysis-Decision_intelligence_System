@@ -3,13 +3,23 @@ __pycache__/
 *.pyc
 .env
 
-# ML / Data
-mlflow_data/
+# MLflow
+mlruns/
+mlflow.db
+
+# Models
 *.pkl
-data/
 
 # Logs
 *.log
+app.log
+
+# Data
+data/
+
+# IDE
+.vscode/
+.idea/
 
 # System
 .DS_Store

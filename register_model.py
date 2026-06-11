@@ -10,7 +10,7 @@ y = np.random.randint(0, 2, 100)
 model = RandomForestClassifier()
 model.fit(X, y)
 
-mlflow.set_tracking_uri("http://localhost:5000")
+mlflow.set_tracking_uri("http://mlflow-server:5000")
 
 with mlflow.start_run():
     mlflow.sklearn.log_model(model, "model")

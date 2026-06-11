@@ -1,17 +1,35 @@
-# 🚀 System Failure Prediction Pipeline
+# AI-Powered Decision Intelligence Platform for Incident Management
 
 ## 📌 Overview
-This project is a real-time system failure prediction pipeline built using distributed architecture.
+Modern enterprise systems generate thousands of alerts, logs, and operational events every day.
 
-It simulates production-like data flow using streaming and machine learning to detect failures and identify root causes.
+This platform combines:
 
+- Event Streaming
+- Machine Learning
+- Root Cause Analysis
+- Decision Intelligence
+- Recommendation Generation
+
+to automate incident investigation and support operational decision-making.
+
+The objective is to reduce Mean Time To Resolution (MTTR) and improve system reliability.
 ---
 
 ## 🏗️ Architecture
 
-Client → FastAPI → Kafka → Consumer → ML Model → Redis
+![Architecture](docs/architecture.png)
 
 ---
+## Current Capabilities
+
+- Real-time event generation
+- Kafka-based event streaming
+- Failure prediction using machine learning
+- Root cause analysis engine
+- Decision recommendation engine
+- FastAPI APIs
+- Docker deployment
 
 ## ⚙️ Tech Stack
 

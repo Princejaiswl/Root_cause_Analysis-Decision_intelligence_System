@@ -18,23 +18,7 @@ The objective is to reduce Mean Time To Resolution (MTTR) and improve system rel
 
 ## 🏗️ Architecture
 
-Event Generator
-      ↓
-Kafka Producer
-      ↓
-Kafka Topic
-      ↓
-Consumer Service
-      ↓
-ML Prediction Engine
-      ↓
-Root Cause Analysis Engine
-      ↓
-Decision Intelligence Engine
-      ↓
-FastAPI API Layer
-      ↓
-Recommended Actions
+![Architecture](docs/architecture.png)
 
 ---
 ## Current Capabilities
